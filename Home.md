@@ -1,1 +1,2 @@
-Welcome to the mse1h2024-telegram wiki!
+# [Информация по проекту №4 ‐ Телеграмм‐бот для уведомления преподавателей](https://github.com/moevm/mse1h2024-telegram/wiki/Информация-по-проекту-№4-‐-Телеграмм‐бот-для-уведомления-преподавателей)
+# [Протоколы встреч](https://github.com/moevm/mse1h2024-telegram/wiki/Протоколы-встреч)
