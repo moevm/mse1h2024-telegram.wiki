@@ -15,5 +15,23 @@ MongoDB предоставляет два типа моделей данных: 
 
 ![Документ table](https://github.com/moevm/mse1h2024-telegram/assets/90785752/f18a31e6-3397-46aa-8148-a0be5db13d56)
 
-[bot_db.table.json](https://github.com/moevm/mse1h2024-telegram/files/14548008/bot_db.table.json)
+Пример заполнения документа в JSON формате - [bot_db.table.json](https://github.com/moevm/mse1h2024-telegram/files/14548008/bot_db.table.json)
 
+* Документ коллекции log 
+
+![Документ log](https://github.com/moevm/mse1h2024-telegram/assets/90785752/cdb911db-a07f-43f5-9948-46f981a75b72)
+
+Пример заполнения документа в JSON формате - [bot_db.log.json](https://github.com/moevm/mse1h2024-telegram/files/14548012/bot_db.log.json)
+
+* Документ коллекции teacher
+
+![Документ teacher](https://github.com/moevm/mse1h2024-telegram/assets/90785752/993242ec-023c-4ac0-9855-21fdd49ead2b)
+
+Пример заполнения документа в JSON формате - [bot_db.teacher.json](https://github.com/moevm/mse1h2024-telegram/files/14548016/bot_db.teacher.json)
+
+* Документ коллекции statistic
+Допусим, собирается стастистика о высланных, дошедших и прочитанных уведомлениях.
+
+![Документ statistic](https://github.com/moevm/mse1h2024-telegram/assets/90785752/26b96fc5-9211-4061-8463-71d755c174f7)
+
+Пример заполнения документа в JSON формате - [statistic.json](https://github.com/moevm/mse1h2024-telegram/files/14548020/statistic.json)
