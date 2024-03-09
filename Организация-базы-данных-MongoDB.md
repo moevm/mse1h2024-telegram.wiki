@@ -15,5 +15,5 @@ MongoDB предоставляет два типа моделей данных: 
 
 ![Документ table](https://github.com/moevm/mse1h2024-telegram/assets/90785752/f18a31e6-3397-46aa-8148-a0be5db13d56)
 
-
+[bot_db.table.json](https://github.com/moevm/mse1h2024-telegram/files/14548008/bot_db.table.json)
 
