@@ -19,17 +19,38 @@ MongoDB предоставляет два типа моделей данных: 
 
 ![Документ table](https://github.com/moevm/mse1h2024-telegram/assets/90785752/f18a31e6-3397-46aa-8148-a0be5db13d56)
 
+* name - название таблицы
+* link - ссылка на таблицу
+* provider - оператор таблицы (гугл, яндекс и тп)
+* update_frequency - частота обновления таблицы
+* pages - страницы таблицы
+    * name - имя листа
+    * teacher_column - столбец преподавателей
+    * columns - отслеживаемые столбцы 
+    * rule - правило для отправки уведомлений
+    * notification_text - текст уведомления
+
 Пример заполнения документа в JSON формате - [bot_db.table.json](https://github.com/moevm/mse1h2024-telegram/files/14548008/bot_db.table.json)
 
 * Документ коллекции log 
 
 ![Документ log](https://github.com/moevm/mse1h2024-telegram/assets/90785752/cdb911db-a07f-43f5-9948-46f981a75b72)
 
+* date - время лога
+* level - уровень (info, error и тд)
+* text - сообщение лога
+
 Пример заполнения документа в JSON формате - [bot_db.log.json](https://github.com/moevm/mse1h2024-telegram/files/14548012/bot_db.log.json)
 
 * Документ коллекции teacher
 
 ![Документ teacher](https://github.com/moevm/mse1h2024-telegram/assets/90785752/993242ec-023c-4ac0-9855-21fdd49ead2b)
+
+* name - имя
+* patronymic - отчество
+* surname - фамилия
+* telegram_login - логин в ТГ
+* role - роль (админ или просто преподаватель)
 
 Пример заполнения документа в JSON формате - [bot_db.teacher.json](https://github.com/moevm/mse1h2024-telegram/files/14548016/bot_db.teacher.json)
 
@@ -38,5 +59,10 @@ MongoDB предоставляет два типа моделей данных: 
 Допусим, собирается стастистика о высланных, дошедших и прочитанных уведомлениях.
 
 ![Документ statistic](https://github.com/moevm/mse1h2024-telegram/assets/90785752/26b96fc5-9211-4061-8463-71d755c174f7)
+
+* name - название статистики
+* sended - отправлено уведомлений
+* received - получено уведомлений
+* read - прочитано уведомлений
 
 Пример заполнения документа в JSON формате - [statistic.json](https://github.com/moevm/mse1h2024-telegram/files/14548020/statistic.json)
