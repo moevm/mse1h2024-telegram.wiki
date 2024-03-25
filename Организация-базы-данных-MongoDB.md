@@ -86,10 +86,9 @@ MongoDB предоставляет два типа моделей данных: 
 * received - получено уведомлений
 * read - прочитано уведомлений
 
+Пример заполнения документа в JSON формате - [statistic.json](https://github.com/moevm/mse1h2024-telegram/files/14548020/statistic.json)
+
 * Документ коллекции telegramuser
 
 * username - тг логин
 * chat_id - id чата
-
-
-Пример заполнения документа в JSON формате - [statistic.json](https://github.com/moevm/mse1h2024-telegram/files/14548020/statistic.json)
