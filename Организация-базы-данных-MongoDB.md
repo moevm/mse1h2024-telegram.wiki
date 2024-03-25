@@ -92,3 +92,5 @@ MongoDB предоставляет два типа моделей данных: 
 
 * username - тг логин
 * chat_id - id чата
+
+![Документ коллекции telegramuser](https://github.com/moevm/mse1h2024-telegram/assets/90785752/3ed8a1a5-88fe-4dd3-95c7-970645bd5854)
