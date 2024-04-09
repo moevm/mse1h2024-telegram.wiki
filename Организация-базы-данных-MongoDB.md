@@ -37,7 +37,7 @@ MongoDB предоставляет два типа моделей данных: 
 ## Пример организации документов
 * Документ коллекции table
 
-![Документ table](https://github.com/moevm/mse1h2024-telegram/assets/90785752/6a23a8a6-cb4e-4ac8-987d-bbca8b9aa53a)
+![Документ table](https://github.com/moevm/mse1h2024-telegram/assets/90785752/20cfe154-88bc-4daf-a1d4-d5091a75687c)
 
 * name - название таблицы
 * link - ссылка на таблицу
