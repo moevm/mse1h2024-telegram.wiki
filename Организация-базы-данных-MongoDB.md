@@ -66,7 +66,7 @@ MongoDB предоставляет два типа моделей данных: 
 
 * Документ коллекции teacher
 
-![Документ teacher](https://github.com/moevm/mse1h2024-telegram/assets/90785752/2aace0d4-2f46-47b7-8248-21c852fa7e90)
+![Документ teacher](https://github.com/moevm/mse1h2024-telegram/assets/90785752/e5544192-fcfc-4e32-9448-d62d84341673)
 
 
 * namesList - список возможных имён
