@@ -41,14 +41,15 @@ MongoDB предоставляет два типа моделей данных: 
 
 * name - название таблицы
 * link - ссылка на таблицу
-* provider - оператор таблицы (гугл, яндекс и тп)
+* provider - оператор таблицы (только GOOGLE)
 * update_frequency - частота обновления таблицы
 * pages - страницы таблицы
     * id - генерируемый uuid (нужно генерировать самому при добавлении новой страницы) (картинка немного outdated, в ней нет id для page)
     * name - имя листа
     * teacher_column - столбец преподавателей
-    * columns - отслеживаемые столбцы 
-    * rule - правило для отправки уведомлений
+    * column1 - первый столбец для сравнения
+    * column2 - второй столбец для сравнения
+    * comparison_operator - оператор сравнения
     * notification_text - текст уведомления
 
 Пример заполнения документа в JSON формате - [bot_db.table.json](https://github.com/moevm/mse1h2024-telegram/files/14548008/bot_db.table.json)
@@ -67,11 +68,8 @@ MongoDB предоставляет два типа моделей данных: 
 
 ![Документ teacher](https://github.com/moevm/mse1h2024-telegram/assets/90785752/993242ec-023c-4ac0-9855-21fdd49ead2b)
 
-* name - имя
-* patronymic - отчество
-* surname - фамилия
+* namesList - список возможных имён
 * telegram_login - логин в ТГ
-* role - роль (админ или просто преподаватель)
 
 Пример заполнения документа в JSON формате - [bot_db.teacher.json](https://github.com/moevm/mse1h2024-telegram/files/14548016/bot_db.teacher.json)
 
@@ -81,10 +79,8 @@ MongoDB предоставляет два типа моделей данных: 
 
 ![Документ statistic](https://github.com/moevm/mse1h2024-telegram/assets/90785752/26b96fc5-9211-4061-8463-71d755c174f7)
 
-* name - название статистики
-* sended - отправлено уведомлений
-* received - получено уведомлений
-* read - прочитано уведомлений
+* hash - хэш сообщений
+* status - статус сообщения
 
 Пример заполнения документа в JSON формате - [statistic.json](https://github.com/moevm/mse1h2024-telegram/files/14548020/statistic.json)
 
