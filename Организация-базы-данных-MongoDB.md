@@ -78,7 +78,7 @@ MongoDB предоставляет два типа моделей данных: 
 
 Допусим, собирается стастистика о высланных, дошедших и прочитанных уведомлениях.
 
-![Документ statistic](https://github.com/moevm/mse1h2024-telegram/assets/90785752/26b96fc5-9211-4061-8463-71d755c174f7)
+![Документ statistic](https://github.com/moevm/mse1h2024-telegram/assets/90785752/d20d65e4-a7a0-4b0c-9ecb-b2958497d768)
 
 * hash - хэш сообщений
 * status - статус сообщения
