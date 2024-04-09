@@ -66,7 +66,9 @@ MongoDB предоставляет два типа моделей данных: 
 
 * Документ коллекции teacher
 
-![Документ teacher](https://github.com/moevm/mse1h2024-telegram/assets/90785752/993242ec-023c-4ac0-9855-21fdd49ead2b)
+![Документ teacher](
+![изображение](https://github.com/moevm/mse1h2024-telegram/assets/90785752/2aace0d4-2f46-47b7-8248-21c852fa7e90)
+
 
 * namesList - список возможных имён
 * telegram_login - логин в ТГ
